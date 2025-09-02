@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>uber</title>
+    <link
+      rel="shortcut icon"
+      href="data:image/png;base64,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"
+      type="image/x-icon"
+    />
+    <!-- bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--fontawesome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- js -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .input {
+        margin-top: 109px;
+        text-align: center;
+      }
+      .boxes {
+        padding: 20px;
+      }
+      #spa1 {
+        width: 193px;
+        height: 46px;
+      }
+      #spa2 {
+        width: 193px;
+        height: 46px;
+      }
+      #spa3 {
+        width: 193px;
+        height: 46px;
+      }
+      #spa4 {
+        width: 193px;
+        height: 46px;
+      }
+      #spa5 {
+        background-color: black;
+      }
+      .login {
+        text-align: center;
+        margin-top: 199px;
+        margin-left: 238px;
+        width: 807px;
+        height: 100px;
+      }
+      #logto {
+        padding-top: 27px;
+      }
+      .sugg {
+        margin-top: 47px;
+        margin-bottom: 20px;
+      }
+      .card {
+        background-color: rgb(194, 197, 199);
+      }
+      #car1 {
+        display: flex;
+      }
+      .logooo{
+        margin-top: 137px;
+    display: flex
+;
+    justify-content: space-between;
+      }
+      .helloo{
+       height: 206px;
+    width: 711px;
+    background-color: #589e9e;
+      }
+      .imggg{
+        padding-top: 40px;
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container">
+        <a class="navbar-brand text-light fs-1 fb-2" href="#">uber</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active text-light" aria-current="page" href="#"
+                >ride</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">drive</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light">bussines</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#"
+                >about <i class="fa-solid fa-angle-down"></i
+              ></a>
+            </li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-light"
+                aria-current="page"
+                href="#"
+              >
+                <i class="fa-solid fa-globe"></i>en</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">help</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">login</a>
+            </li>
+            <li class="nav-item">
+              <button type="button" class="btn btn-light">sign up</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container">
+      <!-- head -->
+      <h1 style="margin-top: 102px; text-align: center">
+        lock in a little peace of mind with reserve
+      </h1>
+      <!-- input box -->
+      <div class="input">
+        <span class="boxes">
+          <input
+            id="spa1"
+            class="rounded"
+            type="text"
+            placeholder="pick up location"
+          />
+        </span>
+        <span class="boxes">
+          <input
+            id="spa2"
+            class="rounded"
+            type="text"
+            placeholder="dropoff location"
+          />
+        </span>
+        <label for="date">date</label>
+        <span class="boxes">
+          <input id="spa3" class="rounded" type="date" placeholder="today" />
+        </span>
+        <span class="boxes">
+          <input id="spa4" class="rounded" type="time" placeholder="now" />
+        </span>
+        <span class="boxes">
+          <button id="spa5" class="rounded text-light">see prices</button>
+        </span>
+      </div>
+      <!-- input box2 -->
+
+      <div class="login border rounded">
+        <span class="text-dark">
+          <h4 id="logto">Log in to see your recent activity</h4>
+        </span>
+        <span> <button class="bg-dark text-light">log in</button></span>
+      </div>
+      <h2 class="sugg">suggestions</h2>
+      <!-- card -->
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card">
+            <!-- <img src="..." class="card-img-top" alt="..."> -->
+            <div id="car1" class="parent">
+              <div class="card-body">
+                <h5 class="card-title">ride</h5>
+                <p class="card-text">
+                  go anywhwer with uber request a eride,hopin go
+                </p>
+                <button class="rounded bg-dark text-light">details</button>
+              </div>
+              <div>
+                <img
+                  src="https://mobile-content.uber.com/launch-experience/ride.png"
+                  alt="hey"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card">
+            <!-- <img src="..." class="card-img-top" alt="..."> -->
+            <div id="car1" class="parent">
+              <div class="card-body">
+                <h5 class="card-title">ride</h5>
+                <p class="card-text">
+                  go anywhwer with uber request a eride,hopin go
+                </p>
+                <button class="rounded bg-dark text-light">details</button>
+              </div>
+              <div>
+                <img
+                  src="https://mobile-content.uber.com/launch-experience/ride.png"
+                  alt="hey"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card">
+            <!-- <img src="..." class="card-img-top" alt="..."> -->
+            <div id="car1" class="parent">
+              <div class="card-body">
+                <h5 class="card-title">ride</h5>
+                <p class="card-text">
+                  go anywhwer with uber request a eride,hopin go
+                </p>
+                <button class="rounded bg-dark text-light">details</button>
+              </div>
+              <div>
+                <img
+                  src="https://mobile-content.uber.com/launch-experience/ride.png"
+                  alt="hey"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card">
+            <!-- <img src="..." class="card-img-top" alt="..."> -->
+            <div id="car1" class="parent">
+              <div class="card-body">
+                <h5 class="card-title">ride</h5>
+                <p class="card-text">
+                  go anywhwer with uber request a eride,hopin go
+                </p>
+                <button class="rounded bg-dark text-light">details</button>
+              </div>
+              <div>
+                <img
+                  src="https://mobile-content.uber.com/launch-experience/ride.png"
+                  alt="hey"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="logooo">
+        <div>
+          <h1>login to see your accout</h1>
+          <p>
+            View past trips, tailored suggestions, support resources, and more.
+          </p>
+          <span><button class="text-light bg-dark">login accout</button>
+         </span>
+         <span> <p>create an accout</p></span>
+        </div>
+        <div>
+            <img src="https://www.uber-assets.com/image/upload/v1753139368/assets/85/0e6b6d-a29e-4960-bcab-46de99547d24/original/Signup-roundededge-1.svg" alt="">
+        </div>
+      </div>
+      
+      <div>
+        <h4>plan for later</h4>
+        <div class="helloo">
+            <h4>Get your ride right with Uber Reserve
+</h4>
+<p>Choose date and time</p>
+        </div>
+       
+      </div>
+    </div>
+  </body>
+</html>
